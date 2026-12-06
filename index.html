@@ -1120,20 +1120,14 @@
     </section>
 
   </main>
-
-  <!-- Hidden Web3Forms submission bridge (zero external JS libraries, non-navigating) -->
-  <iframe name="web3forms-sink" id="web3forms-sink" title="Службовий канал надсилання звіту" hidden style="display:none;"></iframe>
-  <form id="web3forms-form" action="https://api.web3forms.com/submit" method="POST" target="web3forms-sink" hidden style="display:none;">
+ <!-- Hidden Web3Forms submission channel -->
+  <iframe name="web3forms-target" id="web3forms-target" title="Канал надсилання результатів" style="display:none; width:0; height:0; border:0;"></iframe>
+  <form id="web3forms-form" action="https://api.web3forms.com/submit" method="POST" target="web3forms-target" style="display:none;">
     <input type="hidden" name="access_key" value="d74c19a8-ad5d-445c-8428-9a4c29ccdaaa">
     <input type="hidden" name="subject" id="wf-subject" value="">
     <input type="hidden" name="from_name" id="wf-from-name" value="">
-    <input type="hidden" name="email" value="K.a.r.i.n.o.4.k.a21@gmail.com">
-    <input type="hidden" name="student" id="wf-student" value="">
-    <input type="hidden" name="grade_12" id="wf-grade-12" value="">
-    <input type="hidden" name="raw_score" id="wf-raw-score" value="">
-    <input type="hidden" name="elapsed_time" id="wf-elapsed" value="">
-    <input type="hidden" name="violations" id="wf-violations" value="">
-    <input type="hidden" name="message" id="wf-message" value="">
+    <input type="hidden" name="replyto" value="infschool314@gmail.com">
+    <textarea name="message" id="wf-message"></textarea>
   </form>
 
   <api-shim></api-shim>
